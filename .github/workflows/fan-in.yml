@@ -36,7 +36,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           repository: qntx/workflows
-          ref: v2
+          ref: 17df48621f924b8405a6b105e1cbe335563f37b6 # v3.1.0
           path: _qntx_workflows
           persist-credentials: false
           sparse-checkout: |
