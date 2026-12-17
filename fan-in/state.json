@@ -1,14 +1,14 @@
 {
   "qntx/kobe": {
     "commit": "dad6a57a45f9ed8f32c48ea331415647a85f1a46",
-    "validator": "b80a6b985e77af629acf98f880d601bf79ed10fe",
+    "validator": "17df48621f924b8405a6b105e1cbe335563f37b6",
     "ok": true,
-    "synced_at": "2026-12-14T15:52:05.368Z"
+    "synced_at": "2026-12-17T10:52:01.716Z"
   },
   "qntx/ur": {
     "commit": "a565d3257398ff2a4037851dd3ea521a5ce64a53",
-    "validator": "b80a6b985e77af629acf98f880d601bf79ed10fe",
+    "validator": "17df48621f924b8405a6b105e1cbe335563f37b6",
     "ok": true,
-    "synced_at": "2026-12-14T15:52:05.368Z"
+    "synced_at": "2026-12-17T10:52:01.716Z"
   }
 }
